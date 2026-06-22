@@ -1,0 +1,27 @@
+/* div { 
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 50%;
+} */
+ * {
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+ }
+    #navbar {
+        height: 60px;
+        background-color: #000000;    
+    }
+button {
+    
+    background-color: #f08804;
+}
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+a {
+  
+    margin-right: 100px;
+}
